@@ -37,7 +37,8 @@ def manipulate_string():
     # Concantenation, slicing, and formatting put together
     stringText = "The words '{}' and '{}' and '{}' put together is " \
                     + manipString 
-    print(stringText.format(manipString[:1], manipString[2:7],
+    print(stringText.format(manipString[:1], 
+                            manipString[2:7], 
                             manipString[8:]))
 
 
